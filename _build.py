@@ -48,7 +48,7 @@ def page(name, title, desc, body, active=""):
 <meta property="og:url" content="https://{DOMAIN}/{'' if name == 'index.html' else name}">
 <link rel="canonical" href="https://{DOMAIN}/{'' if name == 'index.html' else name}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪺</text></svg>">
-<!-- PINTEREST_VERIFY -->
+<meta name="p:domain_verify" content="0c79af6e38ccbfcae03c8a4640645dd6"/>
 {FONTS}
 <link rel="stylesheet" href="style.css">
 </head>
