@@ -9,7 +9,7 @@ SITE = "The Finds Nest"
 DOMAIN = "thefindsnest.com"
 EMAIL = "hello@thefindsnest.com"
 BABY_PIN = "https://www.pinterest.com/babygirlessentials/"
-HOME_PIN = "https://www.pinterest.com/prettyhomefinds/"   # <- Pretty Home Finds ka asal username
+HOME_PIN = "https://www.pinterest.com/theprettyhomefinds/"
 UPDATED = "December 1, 2026"
 YEAR = "2026"
 
