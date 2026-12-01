@@ -49,6 +49,7 @@ def page(name, title, desc, body, active=""):
 <link rel="canonical" href="https://{DOMAIN}/{'' if name == 'index.html' else name}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪺</text></svg>">
 <meta name="p:domain_verify" content="0c79af6e38ccbfcae03c8a4640645dd6"/>
+<meta name="p:domain_verify" content="1bb4006e05b46ed413b7b32a2ae8dca3"/>
 {FONTS}
 <link rel="stylesheet" href="style.css">
 </head>
